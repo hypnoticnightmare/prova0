@@ -33752,7 +33752,7 @@
         "releaseDate":"2026-12-04"
     },
     {
-        "groupId":1770, "zone":"torso_waistToKnee", "category":"dress", "security":"2d87046f6f6c9dcf", "multiLayered":true, "layerBehavior":"normal",
+        "groupId":1770, "zone":"torso_waistToKnee", "category":"dress", "security":"2d87046f6f6c9dcf", "multiLayered":true, "layerBehavior":"backInFront",
         "name":"Dress",
         "outfitName":"Flowerly",
         "variations":[
