@@ -33770,7 +33770,7 @@
         "releaseDate":"2026-12-04"
     },
     {
-        "groupId":20091, "zone":"torso", "category":"jacket", "security":"908cf6497757c090", "multiLayered":true, "layerBehavior":"normal",
+        "groupId":20091, "zone":"torso", "category":"jacket", "security":"908cf6497757c090", "multiLayered":false, "layerBehavior":"normal",
         "name":"Haori",
         "outfitName":"Yuki Matsuri",
         "variations":[
