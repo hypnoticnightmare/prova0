@@ -33732,5 +33732,41 @@
             {"id":19960, "colors":["black"]}
         ], "criteria":null,
         "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":1810, "zone":"torso_waistToKnee", "category":"dress", "security":"2d6f2bb46a513453", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Dress",
+        "outfitName":"Royal fighter",
+        "variations":[
+            {"id":1810, "colors":["brown","yellow"]},
+            {"id":1811, "colors":["green"]},
+            {"id":1812, "colors":["purple"]},
+            {"id":1813, "colors":["pink"]},
+            {"id":1814, "colors":["blue","green"]},
+            {"id":1815, "colors":["blue"]},
+            {"id":1816, "colors":["orange","yellow"]},
+            {"id":1817, "colors":["red"]},
+            {"id":1818, "colors":["white"]},
+            {"id":1819, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":1770, "zone":"torso_waistToKnee", "category":"dress", "security":"2d87046f6f6c9dcf", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Dress",
+        "outfitName":"Flowerly",
+        "variations":[
+            {"id":1770, "colors":["brown","yellow"]},
+            {"id":1771, "colors":["green"]},
+            {"id":1772, "colors":["purple"]},
+            {"id":1773, "colors":["pink"]},
+            {"id":1774, "colors":["blue","green"]},
+            {"id":1775, "colors":["blue"]},
+            {"id":1776, "colors":["orange","yellow"]},
+            {"id":1777, "colors":["red"]},
+            {"id":1778, "colors":["white"]},
+            {"id":1779, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
     }
 ]
