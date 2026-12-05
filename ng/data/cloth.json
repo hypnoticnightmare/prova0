@@ -33714,5 +33714,23 @@
             {"id":20060, "colors":["black"]}
         ], "criteria":null,
         "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19951, "zone":"torso_waistToKnee", "category":"dress", "security":"387c9d13aeb79bd1", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Dress",
+        "outfitName":"Full throttle!",
+        "variations":[
+            {"id":19951, "colors":["brown","yellow"]},
+            {"id":19952, "colors":["green"]},
+            {"id":19953, "colors":["purple"]},
+            {"id":19954, "colors":["pink"]},
+            {"id":19955, "colors":["blue","green"]},
+            {"id":19956, "colors":["blue"]},
+            {"id":19957, "colors":["orange","yellow"]},
+            {"id":19958, "colors":["red"]},
+            {"id":19959, "colors":["white"]},
+            {"id":19960, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
     }
 ]
