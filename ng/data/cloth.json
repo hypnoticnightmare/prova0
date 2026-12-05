@@ -33678,5 +33678,23 @@
             {"id":19950, "colors":["black"]}
         ], "criteria":{"type":"episode", "info":"Full throttle!", "text":"Desbloqueado durante el episodio 26"},
         "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":1910, "zone":"torso", "category":"top", "security":"680006f0f4d13b8d", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Top",
+        "outfitName":"Kitty girl",
+        "variations":[
+            {"id":1910, "colors":["brown","yellow"]},
+            {"id":1911, "colors":["green"]},
+            {"id":1912, "colors":["purple"]},
+            {"id":1913, "colors":["pink"]},
+            {"id":1914, "colors":["blue","green"]},
+            {"id":1915, "colors":["blue"]},
+            {"id":1916, "colors":["orange","yellow"]},
+            {"id":1917, "colors":["red"]},
+            {"id":1918, "colors":["white"]},
+            {"id":1920, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
     }
 ]
