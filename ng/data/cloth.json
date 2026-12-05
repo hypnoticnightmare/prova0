@@ -33642,5 +33642,41 @@
             {"id":19830, "colors":["black"]}
         ], "criteria":{"type":"gauge", "info":"Desert Diviner", "text":"Desbloqueado durante el evento de medidor\nDesert Diviner"},
         "releaseDate":"2026-11-18"
+    },
+    {
+        "groupId":20001, "zone":"torso", "category":"top", "security":"d55242b77d31c97f", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Top",
+        "outfitName":"On the grid",
+        "variations":[
+            {"id":20001, "colors":["brown","yellow"]},
+            {"id":20002, "colors":["green"]},
+            {"id":20003, "colors":["purple"]},
+            {"id":20004, "colors":["pink"]},
+            {"id":20005, "colors":["blue","green"]},
+            {"id":20006, "colors":["blue"]},
+            {"id":20007, "colors":["orange","yellow"]},
+            {"id":20008, "colors":["red"]},
+            {"id":20009, "colors":["white"]},
+            {"id":20010, "colors":["black"]}
+        ], "criteria":{"type":"episode", "info":"On the grid", "text":"Desbloqueado durante el episodio 26"},
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19941, "zone":"torso", "category":"top", "security":"296cd69dc996a166", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Top",
+        "outfitName":"Full throttle!",
+        "variations":[
+            {"id":19941, "colors":["brown","yellow"]},
+            {"id":19942, "colors":["green"]},
+            {"id":19943, "colors":["purple"]},
+            {"id":19944, "colors":["pink"]},
+            {"id":19945, "colors":["blue","green"]},
+            {"id":19946, "colors":["blue"]},
+            {"id":19947, "colors":["orange","yellow"]},
+            {"id":19948, "colors":["red"]},
+            {"id":19949, "colors":["white"]},
+            {"id":19950, "colors":["black"]}
+        ], "criteria":{"type":"episode", "info":"Full throttle!", "text":"Desbloqueado durante el episodio 26"},
+        "releaseDate":"2026-12-04"
     }
 ]
