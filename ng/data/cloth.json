@@ -33768,5 +33768,59 @@
             {"id":1779, "colors":["black"]}
         ], "criteria":null,
         "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":20091, "zone":"torso", "category":"jacket", "security":"908cf6497757c090", "multiLayered":true, "layerBehavior":"normal",
+        "name":"Haori",
+        "outfitName":"Yuki Matsuri",
+        "variations":[
+            {"id":20091, "colors":["brown","yellow"]},
+            {"id":20092, "colors":["green"]},
+            {"id":20093, "colors":["purple"]},
+            {"id":20094, "colors":["pink"]},
+            {"id":20095, "colors":["blue","green"]},
+            {"id":20096, "colors":["blue"]},
+            {"id":20097, "colors":["orange","yellow"]},
+            {"id":20098, "colors":["red"]},
+            {"id":20099, "colors":["white"]},
+            {"id":20100, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":20011, "zone":"torso", "category":"jacket", "security":"77efaa1f400930c30", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Jacket",
+        "outfitName":"On the grid",
+        "variations":[
+            {"id":20011, "colors":["brown","yellow"]},
+            {"id":20012, "colors":["green"]},
+            {"id":20013, "colors":["purple"]},
+            {"id":20014, "colors":["pink"]},
+            {"id":20015, "colors":["blue","green"]},
+            {"id":20016, "colors":["blue"]},
+            {"id":20017, "colors":["orange","yellow"]},
+            {"id":20018, "colors":["red"]},
+            {"id":20019, "colors":["white"]},
+            {"id":20020, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":19961, "zone":"torso", "category":"jacket", "security":"a8f3c04dc7236ee5", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Sweater",
+        "outfitName":"Full throttle!",
+        "variations":[
+            {"id":19961, "colors":["brown","yellow"]},
+            {"id":19962, "colors":["green"]},
+            {"id":19963, "colors":["purple"]},
+            {"id":19964, "colors":["pink"]},
+            {"id":19965, "colors":["blue","green"]},
+            {"id":19966, "colors":["blue"]},
+            {"id":19967, "colors":["orange","yellow"]},
+            {"id":19968, "colors":["red"]},
+            {"id":19969, "colors":["white"]},
+            {"id":19970, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
     }
 ]
