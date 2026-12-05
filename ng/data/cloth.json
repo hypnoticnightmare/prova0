@@ -33696,5 +33696,23 @@
             {"id":1920, "colors":["black"]}
         ], "criteria":null,
         "releaseDate":"2026-12-04"
+    },
+    {
+        "groupId":20051, "zone":"torso_waistToKnee", "category":"dress", "security":"680006f0f4d13b8d", "multiLayered":false, "layerBehavior":"normal",
+        "name":"Furisode",
+        "outfitName":"Yuki Matsuri",
+        "variations":[
+            {"id":20051, "colors":["brown","yellow"]},
+            {"id":20052, "colors":["green"]},
+            {"id":20053, "colors":["purple"]},
+            {"id":20054, "colors":["pink"]},
+            {"id":20055, "colors":["blue","green"]},
+            {"id":20056, "colors":["blue"]},
+            {"id":20057, "colors":["orange","yellow"]},
+            {"id":20058, "colors":["red"]},
+            {"id":20059, "colors":["white"]},
+            {"id":20060, "colors":["black"]}
+        ], "criteria":null,
+        "releaseDate":"2026-12-04"
     }
 ]
